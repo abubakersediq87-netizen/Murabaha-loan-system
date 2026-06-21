@@ -1,0 +1,38 @@
+@import url('https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* د چاپ سټایلونه */
+@media print {
+  button, .tabs-container, .info-cards, .edit-controls, .search-container, .card .form-group:first-child {
+    display: none !important;
+  }
+  
+  .contract, .receipt {
+    margin: 0;
+    padding: 20px;
+    box-shadow: none;
+    border: 1px solid #ccc;
+  }
+  
+  body {
+    background: white;
+    padding: 0;
+  }
+  
+  .container {
+    box-shadow: none;
+    margin: 0;
+    border-radius: 0;
+  }
+}
